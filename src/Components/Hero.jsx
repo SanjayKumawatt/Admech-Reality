@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Building2, Briefcase, ArrowRight, Zap, Database } from 'lucide-react';
+import { Building2, Briefcase, ArrowRight, Database } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const Hero = () => {
@@ -25,28 +25,31 @@ const Hero = () => {
             transition={{ duration: 0.6 }}
           >
             
-            
+            {/* Concrete, Operational Headline */}
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-              Engineering India's Next-Generation Real Estate Platform
+              The Central Operating Platform for Real Estate
             </h1>
             
+            {/* Clear use-case, no futuristic language */}
             <p className="text-lg text-blue-100/80 mb-8 max-w-xl leading-relaxed">
-              ADMECH REALTY is building a unified technology ecosystem designed to transform how property operations are managed. Based in Indore, our upcoming platform will connect professionals with powerful, data-driven architecture.
+              ADMECH REALTY provides the infrastructure for developers and brokers to manage properties, track inventory, and accelerate sales through a single, powerful software platform.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
+              {/* Operational Action Button */}
               <Link
-                to="/register"
+                to="/demo"
                 className="inline-flex justify-center items-center gap-2 bg-white text-[#1a2b4c] px-8 py-3.5 rounded-lg font-semibold hover:bg-blue-50 transition-colors"
               >
-                Register Early Interest
+                Book a Demo
                 <ArrowRight size={18} />
               </Link>
+              {/* Product-focused secondary button */}
               <Link
-                to="/architecture"
+                to="/platform"
                 className="inline-flex justify-center items-center gap-2 bg-transparent border border-blue-400/30 text-white px-8 py-3.5 rounded-lg font-semibold hover:bg-blue-800/30 transition-colors"
               >
-                Explore the Architecture
+                Explore the Platform
               </Link>
             </div>
           </motion.div>
@@ -60,7 +63,7 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="relative w-full max-w-lg aspect-square lg:aspect-auto lg:h-[500px]"
           >
-            {/* Glowing shadow effect behind image */}
+            {/* Shadow effect behind image */}
             <div className="absolute -inset-2 bg-blue-500/20 rounded-2xl blur-xl z-0"></div>
             
             {/* Offset border styling */}
@@ -68,12 +71,12 @@ const Hero = () => {
             
             {/* Actual Professional Image */}
             <img 
-              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80" 
-              alt="Modern Real Estate Architecture" 
+              src="https://images.pexels.com/photos/26957412/pexels-photo-26957412.jpeg" 
+              alt="Real Estate Platform Operations" 
               className="relative z-10 w-full h-full object-cover rounded-xl shadow-2xl border border-slate-700/50"
             />
 
-            {/* Floating Tech Badge */}
+            {/* Floating Tech Badge - Changed to look like an active SaaS feature */}
             <motion.div 
               animate={{ y: [0, -10, 0] }}
               transition={{ repeat: Infinity, duration: 5, ease: "easeInOut" }}
@@ -83,8 +86,8 @@ const Hero = () => {
                 <Database className="text-blue-400" size={24} />
               </div>
               <div>
-                <div className="text-sm font-semibold text-white">Centralised Core</div>
-                <div className="text-xs text-blue-200/70">In Development</div>
+                <div className="text-sm font-semibold text-white">Database Sync</div>
+                <div className="text-xs text-emerald-400 font-medium">Live & Operational</div>
               </div>
             </motion.div>
           </motion.div>

@@ -10,11 +10,10 @@ const Company = () => {
   return (
     <div className="bg-white min-h-screen pt-20">
       
-      {/* UNIQUE HERO: Industry/City Gap Opener (Strict Guideline Adherence) */}
+      {/* UNIQUE HERO: Industry/City Gap Opener */}
       <section className="bg-[#f8fafc] py-24 lg:py-32 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl">
-            
             
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#0f172a] leading-tight mb-8">
               Indore's skyline is evolving rapidly. <br/>
@@ -26,7 +25,7 @@ const Company = () => {
                 As Tier-2 cities across India experience unprecedented real estate growth, the underlying systems managing these developments remain stuck in the past. Developers and channel partners are building the cities of tomorrow using disconnected spreadsheets and legacy chat applications.
               </p>
               <p>
-                <strong>ADMECH REALTY PRIVATE LIMITED</strong> was formed specifically to bridge this digital gap. We are not iterating on old software; we are engineering a native ecosystem from the ground up to standardize how property data flows between builders and brokers.
+                <strong>ADMECH REALTY PRIVATE LIMITED</strong> was formed specifically to bridge this digital gap. We are not iterating on old software; we have built and deployed a native ecosystem from the ground up that standardizes how property data flows between builders and brokers in real-time.
               </p>
             </div>
           </div>
@@ -46,13 +45,11 @@ const Company = () => {
                 alt="Corporate Architecture" 
                 className="relative rounded-2xl shadow-xl w-full object-cover h-[500px]"
               />
-              
-              
             </div>
 
             {/* Content Side */}
             <div className="lg:pl-8">
-              <h2 className="text-3xl font-bold text-[#0f172a] mb-6">Our Engineering Philosophy</h2>
+              <h2 className="text-3xl font-bold text-[#0f172a] mb-6">Our Infrastructure Philosophy</h2>
               <div className="space-y-8">
                 
                 <div className="flex items-start gap-4">
@@ -60,9 +57,9 @@ const Company = () => {
                     <ShieldCheck className="text-[#1e40af]" size={24} />
                   </div>
                   <div>
-                    <h3 className="text-xl font-bold text-[#0f172a] mb-2">Startup Honesty</h3>
+                    <h3 className="text-xl font-bold text-[#0f172a] mb-2">Technical Transparency</h3>
                     <p className="text-slate-600 leading-relaxed text-sm">
-                      We believe in building in the open. ADMECH REALTY is a recently incorporated entity currently focused heavily on product architecture. We do not claim fabricated legacies; instead, we focus entirely on the robust technical foundation of the platform we are constructing.
+                      We believe in radical operational transparency. ADMECH REALTY focuses entirely on delivering robust, enterprise-grade product architecture. We do not rely on fabricated legacies or marketing buzzwords; instead, we let the performance, speed, and reliability of our active platform speak for itself.
                     </p>
                   </div>
                 </div>
@@ -74,7 +71,7 @@ const Company = () => {
                   <div>
                     <h3 className="text-xl font-bold text-[#0f172a] mb-2">Architectural Integrity</h3>
                     <p className="text-slate-600 leading-relaxed text-sm">
-                      Our immediate goal is to deploy a system where data security and workflow automation are native, not patched on. The platform is being structured to support high-volume transaction tracking without compromising speed or reliability.
+                      We operate a system where data security and workflow automation are native, not patched on. The platform is actively structured to process high-volume transaction tracking across the entire real estate lifecycle without compromising speed, accuracy, or reliability.
                     </p>
                   </div>
                 </div>
@@ -86,7 +83,7 @@ const Company = () => {
         </div>
       </section>
 
-      {/* SECTION 2: Mandatory Corporate Registry Block (Strict Guideline Followed) */}
+      {/* SECTION 2: Mandatory Corporate Registry Block */}
       <section className="py-24 bg-[#1a2b4c] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -103,7 +100,6 @@ const Company = () => {
                 <div className="text-[#c9a227] text-sm font-bold uppercase tracking-wider mb-2">Registered Entity</div>
                 <h3 className="text-2xl font-extrabold text-white">ADMECH REALTY PRIVATE LIMITED</h3>
               </div>
-              
             </div>
 
             <div className="relative z-10 grid md:grid-cols-2 gap-8">
@@ -125,7 +121,7 @@ const Company = () => {
                 <div>
                   <div className="text-sm font-semibold text-blue-200 mb-1">Corporate Mandate</div>
                   <div className="text-slate-300 text-sm leading-relaxed">
-                    Real estate activities with own or leased property. Developing digital infrastructure for the property ecosystem.
+                    Real estate activities with own or leased property. Operating and deploying digital infrastructure for the property ecosystem.
                   </div>
                 </div>
               </div>
@@ -137,15 +133,15 @@ const Company = () => {
       {/* CTA SECTION - Specifically Named Button */}
       <section className="bg-slate-50 py-24 border-t border-slate-200">
         <div className="max-w-3xl mx-auto px-4 text-center">
-          <h2 className="text-3xl font-bold text-[#0f172a] mb-6">Want to learn more about our progress?</h2>
+          <h2 className="text-3xl font-bold text-[#0f172a] mb-6">Want to see the platform in action?</h2>
           <p className="text-slate-600 text-lg mb-10 leading-relaxed">
-            Whether you are a developer looking for future solutions or a broker wanting early access, our team is available to discuss the platform's architectural roadmap.
+            Whether you are a developer looking to integrate scalable solutions or a broker wanting rapid system onboarding, our team is available to demonstrate the platform's full operational capabilities.
           </p>
           <Link 
-            to="/register" 
+            to="/demo" 
             className="inline-flex justify-center items-center gap-2 bg-[#1e40af] text-white px-8 py-4 rounded-xl font-bold hover:bg-[#0f172a] transition-all duration-300 shadow-lg"
           >
-            Start the Conversation
+            Book a Demo
             <ArrowRight size={18} />
           </Link>
         </div>

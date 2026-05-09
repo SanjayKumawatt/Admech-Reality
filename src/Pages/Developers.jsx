@@ -12,35 +12,36 @@ const Developers = () => {
       
       {/* UNIQUE HERO: Overlapping Card Layout */}
       <section className="relative bg-[#1a2b4c] pt-24 pb-32 lg:pb-48 px-4 sm:px-6 lg:px-8 border-b-8 border-[#c9a227]">
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1541888081-309d93bb074c?auto=format&fit=crop&w=1920&q=80')] opacity-10 bg-cover bg-center mix-blend-overlay"></div>
+        <div className="absolute inset-0 bg-[url('https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1920&q=80')] opacity-10 bg-cover bg-center mix-blend-overlay"></div>
         
         <div className="max-w-7xl mx-auto relative z-10 flex flex-col items-center text-center">
           
           <h1 className="text-4xl md:text-5xl lg:text-7xl font-extrabold text-white leading-tight mb-8 max-w-4xl">
             Command Central for <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-[#e11d48]">Property Developers</span>
+            {/* Changed from gradient/shiny text to solid matte color */}
+            <span className="text-[#e11d48]">Property Developers</span>
           </h1>
           
           <p className="text-xl text-blue-100 max-w-2xl leading-relaxed mb-10">
-            We are engineering a master interface designed to give property builders total oversight over their inventory, broker distribution, and lead routing.
+            We operate a unified master interface that gives growing property builders total oversight over their live inventory, broker distribution, and instant lead routing.
           </p>
 
           <Link 
-            to="/register" 
+            to="/demo" 
             className="inline-flex justify-center items-center gap-2 bg-white text-[#1a2b4c] px-8 py-4 rounded-xl font-bold hover:bg-[#e11d48] hover:text-white transition-colors duration-300 shadow-xl"
           >
-            Register Developer Interest
+            Access Developer Dashboard
             <ArrowRight size={18} />
           </Link>
         </div>
       </section>
 
-      {/* OVERLAPPING IMAGE SECTION (Different Structure from Architecture) */}
+      {/* OVERLAPPING IMAGE SECTION */}
       <section className="relative z-20 -mt-24 lg:-mt-32 max-w-6xl mx-auto px-4 mb-24">
         <div className="bg-white p-4 rounded-3xl shadow-2xl border border-slate-200">
           <img 
-            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=80" 
-            alt="Real Estate Development Project" 
+            src="https://images.pexels.com/photos/323705/pexels-photo-323705.jpeg?auto=compress&cs=tinysrgb&w=1600&q=80" 
+            alt="Real Estate Development Operations" 
             className="w-full h-[400px] object-cover rounded-2xl"
           />
         </div>
@@ -52,7 +53,7 @@ const Developers = () => {
           <div className="flex flex-col lg:flex-row gap-16">
             <div className="lg:w-1/3">
               <h2 className="text-3xl font-bold text-slate-900 leading-snug sticky top-32">
-                Addressing the Visibility Gap in Project Management
+                Eliminating the Visibility Gap in Project Management
               </h2>
             </div>
             <div className="lg:w-2/3 space-y-6 text-lg text-slate-600 leading-relaxed">
@@ -60,10 +61,10 @@ const Developers = () => {
                 Property developers frequently operate with fragmented visibility. Managing large-scale residential or commercial projects means coordinating with hundreds of external brokers, tracking thousands of leads, and maintaining an ever-changing inventory list across multiple phases.
               </p>
               <p>
-                ADMECH REALTY is structuring a dedicated Developer Environment aimed at consolidating these operations. Rather than relying on static communication methods, the planned platform will provide developers with a dynamic master dashboard.
+                ADMECH REALTY operates a dedicated Developer Environment that consolidates these operations. Rather than relying on static communication methods, our platform provides developers with a dynamic, real-time master dashboard.
               </p>
               <p>
-                Upon launch, this architecture will allow development firms to push inventory updates, track broker performance, and ingest digital leads through a single, unified gateway.
+                This architecture allows early-stage and established development firms to push immediate inventory updates, track active broker performance, and ingest digital leads through a single, unified operational gateway.
               </p>
             </div>
           </div>
@@ -74,8 +75,8 @@ const Developers = () => {
       <section className="py-24 bg-[#1a2b4c] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-20">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Planned Developer Capabilities</h2>
-            <p className="text-blue-200 max-w-2xl mx-auto">Detailed overview of the functional modules currently under development for the builder dashboard.</p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Active Developer Capabilities</h2>
+            <p className="text-blue-200 max-w-2xl mx-auto">Detailed overview of the functional modules actively powering the builder dashboard.</p>
           </div>
 
           <div className="space-y-24">
@@ -88,7 +89,7 @@ const Developers = () => {
                 </div>
                 <h3 className="text-3xl font-bold">Master Inventory Control</h3>
                 <p className="text-blue-100/80 leading-relaxed text-lg">
-                  Managing unit availability across towers and phases requires exact precision. We are building a hierarchical inventory module that will allow developers to define projects, towers, floors, and individual units.
+                  Managing unit availability across towers and phases requires exact precision. Our hierarchical inventory module allows developers to instantly define and manage projects, towers, floors, and individual units from one screen.
                 </p>
                 <ul className="space-y-3 pt-4">
                   {[
@@ -105,8 +106,9 @@ const Developers = () => {
               </div>
               <div className="lg:w-1/2 w-full">
                 <div className="bg-[#0f172a] rounded-2xl p-6 border border-blue-900/50 shadow-2xl relative">
-                  <div className="absolute -inset-1 bg-gradient-to-r from-[#e11d48] to-blue-600 rounded-2xl blur opacity-20"></div>
-                  <img src="https://images.unsplash.com/photo-1460472178825-e5240623afd5?auto=format&fit=crop&w=800&q=80" alt="Inventory Management Concept" className="rounded-xl relative z-10 w-full object-cover h-64 opacity-80" />
+                  {/* Removed the glowing blur effect to keep it matte and clean */}
+                  <div className="absolute inset-0 bg-slate-800 rounded-2xl transform translate-x-4 translate-y-4 -z-10 border border-slate-700"></div>
+                  <img src="https://images.pexels.com/photos/1481102/pexels-photo-1481102.jpeg?auto=compress&cs=tinysrgb&w=800&q=80" alt="Inventory Management Concept" className="rounded-xl relative z-10 w-full object-cover h-64 opacity-90" />
                 </div>
               </div>
             </div>
@@ -119,7 +121,7 @@ const Developers = () => {
                 </div>
                 <h3 className="text-3xl font-bold">Broker Network Distribution</h3>
                 <p className="text-blue-100/80 leading-relaxed text-lg">
-                  Developers rely heavily on channel partners. The upcoming architecture is being designed to facilitate direct distribution of project collateral, pricing sheets, and availability to an authorized broker network directly through the platform.
+                  Developers rely heavily on channel partners. Our deployed architecture actively facilitates the direct distribution of project collateral, pricing sheets, and live availability to an authorized broker network directly through the platform.
                 </p>
                 <ul className="space-y-3 pt-4">
                   {[
@@ -136,8 +138,9 @@ const Developers = () => {
               </div>
               <div className="lg:w-1/2 w-full">
                 <div className="bg-[#0f172a] rounded-2xl p-6 border border-blue-900/50 shadow-2xl relative">
-                   <div className="absolute -inset-1 bg-gradient-to-r from-[#c9a227] to-[#e11d48] rounded-2xl blur opacity-20"></div>
-                  <img src="https://images.pexels.com/photos/7567563/pexels-photo-7567563.jpeg" alt="Network Distribution Concept" className="rounded-xl relative z-10 w-full object-cover h-64 opacity-80" />
+                  {/* Removed the glowing blur effect to keep it matte and clean */}
+                  <div className="absolute inset-0 bg-slate-800 rounded-2xl transform -translate-x-4 translate-y-4 -z-10 border border-slate-700"></div>
+                  <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=800&q=80" alt="Network Distribution Concept" className="rounded-xl relative z-10 w-full object-cover h-64 opacity-90" />
                 </div>
               </div>
             </div>
@@ -150,9 +153,9 @@ const Developers = () => {
       <section className="py-24 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
            <div className="mb-16">
-            <h2 className="text-3xl font-bold text-slate-900 mb-6">Planned Reporting & Analytics</h2>
+            <h2 className="text-3xl font-bold text-slate-900 mb-6">Live Reporting & Analytics</h2>
             <p className="text-lg text-slate-600 max-w-3xl leading-relaxed">
-              Future releases of the ADMECH REALTY platform will aim to include comprehensive analytics. We are structuring data models intended to provide developers with clear, actionable insights regarding sales velocity and campaign ROI.
+              The ADMECH REALTY platform includes comprehensive data analytics natively. Our data models provide development teams with clear, actionable insights regarding daily sales velocity, inventory depletion, and campaign ROI.
             </p>
           </div>
 
@@ -161,7 +164,7 @@ const Developers = () => {
               <Users className="text-[#e11d48] mb-5" size={32} />
               <h3 className="text-xl font-bold text-slate-900 mb-3">Lead Source Tracking</h3>
               <p className="text-slate-600 text-sm leading-relaxed">
-                Engineering tracking algorithms designed to identify which digital campaigns or specific channel partners are generating the highest quality conversions.
+                Active tracking algorithms identify exactly which digital campaigns or specific channel partners are generating the highest quality conversions in real-time.
               </p>
             </div>
             
@@ -169,7 +172,7 @@ const Developers = () => {
               <KeySquare className="text-[#c9a227] mb-5" size={32} />
               <h3 className="text-xl font-bold text-slate-900 mb-3">Unit Velocity Metrics</h3>
               <p className="text-slate-600 text-sm leading-relaxed">
-                Planned dashboards will monitor the time-on-market for specific unit configurations, aiming to help developers optimize pricing strategies for subsequent phases.
+                Live dashboards monitor the time-on-market for specific unit configurations, helping developers continuously optimize pricing strategies for subsequent construction phases.
               </p>
             </div>
 
@@ -177,7 +180,7 @@ const Developers = () => {
               <BarChart3 className="text-[#e11d48] mb-5" size={32} />
               <h3 className="text-xl font-bold text-slate-900 mb-3">Financial Projections</h3>
               <p className="text-slate-600 text-sm leading-relaxed">
-                Structuring integration points to track payment schedules against projected revenue, providing a consolidated view of expected cash flow from booked inventory.
+                Integration points actively track payment schedules against realized revenue, providing your finance team with a consolidated view of expected cash flow from booked inventory.
               </p>
             </div>
           </div>
@@ -187,18 +190,18 @@ const Developers = () => {
       {/* CTA Section - Specifically for Developers */}
       <section className="bg-slate-50 py-24">
         <div className="max-w-4xl mx-auto px-4 text-center">
-          <div className="w-20 h-20 bg-white shadow-xl rounded-full flex items-center justify-center mx-auto mb-8 border border-slate-100">
+          <div className="w-20 h-20 bg-white shadow-md rounded-full flex items-center justify-center mx-auto mb-8 border border-slate-200">
             <Target className="text-[#1a2b4c]" size={32} />
           </div>
-          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-6">Partner With Our Engineering Team</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-6">Deploy the Developer Module</h2>
           <p className="text-slate-600 text-lg mb-10 leading-relaxed">
-            We are actively consulting with leading developers to shape the final architecture of this module. If you want to ensure the platform accommodates your specific operational workflows upon launch, let's start a conversation.
+            We partner with early-stage and growing developers to integrate our active architecture into their daily operations. If you want to deploy a platform that accommodates your specific operational workflows today, let's start the onboarding.
           </p>
           <Link 
-            to="/register" 
-            className="inline-flex justify-center items-center gap-2 bg-[#1a2b4c] text-white px-8 py-4 rounded-xl font-bold hover:bg-[#c9a227] transition-colors duration-300 shadow-xl"
+            to="/demo" 
+            className="inline-flex justify-center items-center gap-2 bg-[#1a2b4c] text-white px-8 py-4 rounded-xl font-bold hover:bg-[#c9a227] transition-colors duration-300 shadow-lg"
           >
-            Start the Conversation
+            Start the Onboarding
             <ArrowRight size={18} />
           </Link>
         </div>

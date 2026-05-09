@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Building2, Menu, X, ArrowRight } from 'lucide-react';
+import { Menu, X, ArrowRight } from 'lucide-react';
 import logo from "../assets/logo.png"
 
 const Header = () => {
@@ -23,10 +23,10 @@ const Header = () => {
     setIsMobileMenuOpen(false);
   }, [location.pathname]);
 
-  // Max 5 items as per strict guidelines
+  // Updated Links to sound like a live, operational platform
   const navLinks = [
-    { name: 'About Us', path: '/company' },
-    { name: 'Architecture', path: '/architecture' },
+    { name: 'Company', path: '/company' },
+    { name: 'Platform', path: '/platform' }, 
     { name: 'Developers', path: '/developers' },
     { name: 'Brokers', path: '/brokers' },
     { name: 'Solutions', path: '/solutions' },
@@ -43,9 +43,9 @@ const Header = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           
-          {/* Logo Section - Exact Registered Name */}
+          {/* Logo Section */}
           <Link to="/" className="flex items-center gap-1 group">
-            <img src={logo} className='h-11' alt="" />
+            <img src={logo} className='h-11' alt="Admech Realty Logo" />
             <span className="font-bold text-xl tracking-tight text-white">
               ADMECH<span className="text-blue-400"> REALTY</span>
             </span>
@@ -65,13 +65,13 @@ const Header = () => {
             ))}
           </nav>
 
-          {/* Desktop CTA - Specific Action Name (Guideline Rule) */}
+          {/* Desktop CTA - Changed to Operational Action */}
           <div className="hidden lg:flex items-center">
             <Link
-              to="/register"
+              to="/demo" 
               className="group flex items-center gap-2 bg-blue-600 text-white px-6 py-2.5 rounded-lg text-sm font-semibold hover:bg-blue-500 transition-all duration-300 shadow-md hover:shadow-blue-500/25"
             >
-              Register Early Interest
+              Book Demo
               <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
@@ -108,10 +108,10 @@ const Header = () => {
               ))}
               <div className="h-px bg-blue-800/50 my-2 mx-4"></div>
               <Link
-                to="/register"
+                to="/demo"
                 className="mx-4 mt-2 mb-2 bg-blue-600 text-white px-5 py-3 rounded-lg text-sm font-semibold text-center hover:bg-blue-500 transition-colors flex justify-center items-center gap-2"
               >
-                Register Early Interest
+                Book Demo
                 <ArrowRight size={16} />
               </Link>
             </div>

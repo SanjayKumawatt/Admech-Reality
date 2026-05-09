@@ -11,6 +11,8 @@ import Company from './Pages/About'
 import Register from './Pages/Register'
 import Legal from './Pages/Legal'
 import PlatformSecurity from './Pages/PlatformSecurity'
+import Platform from './Pages/Platform'
+import Demo from './Pages/Demo'
 
 const App = () => {
 
@@ -25,8 +27,8 @@ const App = () => {
           element:<Home/>
         },
         {
-          path:"/architecture",
-          element:<Architecture/>
+          path:"/platform",
+          element:<Platform/>
         },
         {
           path:"/developers",
@@ -49,13 +51,17 @@ const App = () => {
           element:<Register/>
         },
         {
-          path:"/legal",
-          element:<Legal/>
+          path:"/demo",
+          element:<Demo/>
         },
-        {
-          path:"/platform-security",
-          element:<PlatformSecurity/>
-        },
+        // {
+        //   path:"/legal",
+        //   element:<Legal/>
+        // },
+        // {
+        //   path:"/platform-security",
+        //   element:<PlatformSecurity/>
+        // },
 
       ]
     }

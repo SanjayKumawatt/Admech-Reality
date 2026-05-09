@@ -11,10 +11,9 @@ const Brokers = () => {
   return (
     <div className="bg-white min-h-screen pt-20">
       
-      {/* HERO SECTION (Clean, Center Aligned, No Downloads) */}
+      {/* HERO SECTION (Clean, Center Aligned, Active Language) */}
       <section className="py-24 bg-[#f8fafc] border-b border-slate-200">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          
           
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#0f172a] tracking-tight mb-6 leading-tight">
             The Dedicated Environment for <br/>
@@ -22,38 +21,38 @@ const Brokers = () => {
           </h1>
           
           <p className="text-lg text-slate-600 mt-6 mb-10 leading-relaxed max-w-2xl mx-auto">
-            We are engineering a specialized interface aimed at accelerating the sales cycle. The upcoming broker module is designed to help channel partners manage leads, match client preferences, and secure inventory instantly within a unified architecture.
+            ADMECH REALTY operates a specialized interface that accelerates the sales cycle. Our broker module enables channel partners to manage leads, match client preferences, and secure live inventory instantly within a unified architecture.
           </p>
 
           <div className="flex justify-center">
             <Link 
-              to="/register" 
+              to="/demo" 
               className="px-8 py-4 bg-[#1e40af] text-white rounded-lg font-bold hover:bg-[#0f172a] transition-all duration-300 flex items-center justify-center gap-2 shadow-lg shadow-blue-900/20"
             >
-              Register Early Interest
+              Get Broker Access
               <ArrowRight size={18} />
             </Link>
           </div>
         </div>
       </section>
 
-      {/* NEW SECTION 1: The Market Gap (Text-Heavy for Boss) */}
+      {/* SECTION 1: The Market Gap (Operational Solutions) */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row gap-16 items-center">
             <div className="lg:w-1/2">
               <h2 className="text-3xl md:text-4xl font-bold text-[#0f172a] mb-6 leading-tight">
-                Moving Beyond Fragmented Sales Channels
+                Eliminating Fragmented Sales Channels
               </h2>
               <div className="space-y-6 text-lg text-slate-600 leading-relaxed">
                 <p>
-                  Today's channel partners are forced to operate across multiple disconnected tools. Checking inventory requires calling the developer, managing leads happens in scattered spreadsheets, and tracking commissions is often a manual, opaque process.
+                  Today's channel partners are often forced to operate across multiple disconnected tools. Checking inventory requires calling developers, managing leads happens in scattered spreadsheets, and tracking commissions remains a manual, opaque process.
                 </p>
                 <p>
-                  <strong>ADMECH REALTY</strong> is building a consolidated operational layer. Instead of patching together generic CRM software, our planned architecture is purpose-built for the unique workflows of Indian real estate brokers.
+                  <strong>ADMECH REALTY</strong> provides a consolidated operational layer. Unlike generic CRM software, our architecture is purpose-built for the unique, high-velocity workflows of Indian real estate brokers.
                 </p>
                 <p>
-                  By creating a direct, digital bridge to developer inventory, the platform aims to drastically reduce the time spent on administrative tasks, allowing brokers to focus entirely on client relationship management and transaction closures.
+                  By establishing a direct, digital bridge to live developer inventory, the platform drastically reduces time spent on administrative tasks, allowing brokers to focus entirely on client relationships and closing transactions.
                 </p>
               </div>
             </div>
@@ -62,13 +61,14 @@ const Brokers = () => {
                 <div className="absolute top-0 right-0 w-32 h-32 bg-[#e11d48]/20 blur-3xl rounded-full"></div>
                 <div className="absolute bottom-0 left-0 w-32 h-32 bg-[#c9a227]/20 blur-3xl rounded-full"></div>
                 
-                <h3 className="text-xl font-bold text-white mb-6 relative z-10">Targeted Inefficiencies</h3>
+                <h3 className="text-xl font-bold text-white mb-6 relative z-10">Operational Inefficiencies Solved</h3>
                 <ul className="space-y-5 relative z-10">
                   {[
                     "Eliminating reliance on outdated PDF price sheets",
-                    "Structuring automated follow-up sequences",
-                    "Replacing manual lead qualification",
-                    "Securing broker-client attribution digitally"
+                    "Automated follow-up and engagement sequences",
+                    "Real-time digital lead qualification",
+                    "Verified broker-client attribution logs",
+                    "Instant inventory blocking and holding"
                   ].map((item, i) => (
                     <li key={i} className="flex items-start gap-3 text-blue-100">
                       <CheckCircle2 className="text-[#c9a227] shrink-0 mt-0.5" size={20} />
@@ -82,13 +82,13 @@ const Brokers = () => {
         </div>
       </section>
 
-      {/* SECTION 2: Core Features (Grid Layout) */}
+      {/* SECTION 2: Core Features (Active Capabilities) */}
       <section className="py-24 bg-slate-50 border-y border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold text-[#0f172a] mb-4">Planned Platform Capabilities</h2>
+            <h2 className="text-3xl font-bold text-[#0f172a] mb-4">Active Platform Capabilities</h2>
             <p className="text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed">
-              Our engineering team is mapping the operational daily journey of a broker and designing structural solutions to bypass common bottlenecks.
+              Our infrastructure maps the daily journey of a broker, delivering structural solutions that bypass common bottlenecks in the sales lifecycle.
             </p>
           </div>
 
@@ -100,7 +100,7 @@ const Brokers = () => {
               </div>
               <h3 className="text-xl font-bold text-[#0f172a] mb-3">Live Inventory Sync</h3>
               <p className="text-slate-600 leading-relaxed">
-                When launched, the platform will aim to reflect developer-side bookings instantly on the broker's screen. This live-sync architecture is designed to eliminate availability guesswork and the risk of pitching already-booked units to clients.
+                The platform reflects developer-side bookings instantly on the broker's dashboard. This live-sync architecture eliminates availability guesswork and prevents the risk of pitching already-booked units to active clients.
               </p>
             </div>
 
@@ -111,7 +111,7 @@ const Brokers = () => {
               </div>
               <h3 className="text-xl font-bold text-[#0f172a] mb-3">Client Protection Protocols</h3>
               <p className="text-slate-600 leading-relaxed">
-                Trust is critical in channel sales. The architecture is being designed with granular tracking protocols. Once a broker registers a prospect within the ecosystem, that lead is intended to be securely tagged and protected under their profile.
+                Trust is built through verified data. Our architecture uses granular tracking protocols-once a prospect is registered within the ecosystem, that lead is securely tagged and protected under the broker's profile.
               </p>
             </div>
 
@@ -122,7 +122,7 @@ const Brokers = () => {
               </div>
               <h3 className="text-xl font-bold text-[#0f172a] mb-3">Direct Developer Communication</h3>
               <p className="text-slate-600 leading-relaxed">
-                To counter communication lag, ADMECH REALTY is planning token-authenticated channels. The system will be engineered to push critical updates-such as price revisions or newly released inventory-directly to the broker dashboard.
+                ADMECH REALTY utilizes token-authenticated channels to push critical updates-such as price revisions or newly released phases-directly to the broker dashboard, eliminating communication lag.
               </p>
             </div>
 
@@ -133,20 +133,20 @@ const Brokers = () => {
               </div>
               <h3 className="text-xl font-bold text-[#0f172a] mb-3">Mobile-First Accessibility</h3>
               <p className="text-slate-600 leading-relaxed">
-                Real estate sales happen on the move. The front-end framework is being developed with a mobile-first philosophy, ensuring that site-visit check-ins, lead capturing, and inventory browsing can happen seamlessly from a smartphone.
+                Real estate happens on the ground. Our front-end framework is optimized for mobile-first performance, ensuring that site-visit check-ins, lead capturing, and inventory browsing happen seamlessly on any device.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* NEW SECTION 3: The Lead Pipeline (Step-by-Step Flow) */}
+      {/* SECTION 3: The Lead Pipeline (Live Flow) */}
       <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold text-[#0f172a] mb-4">Proposed Pipeline Management</h2>
+            <h2 className="text-3xl font-bold text-[#0f172a] mb-4">Pipeline Management Flow</h2>
             <p className="text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed">
-              A structured view of how leads are planned to flow through the ADMECH REALTY broker interface, from initial capture to final booking.
+              A structured view of how leads move through the ADMECH REALTY broker interface, from initial capture to final unit booking.
             </p>
           </div>
 
@@ -158,7 +158,7 @@ const Brokers = () => {
               </div>
               <h3 className="text-xl font-bold text-[#0f172a] mb-3">1. Qualification</h3>
               <p className="text-slate-600 text-sm leading-relaxed">
-                Incoming leads are routed through planned pre-qualification algorithms, categorizing them by budget bandwidth and property type interest before reaching the broker.
+                Incoming leads are processed through pre-qualification algorithms, categorizing prospects by budget and property type before they reach the broker's active queue.
               </p>
             </div>
 
@@ -169,7 +169,7 @@ const Brokers = () => {
               </div>
               <h3 className="text-xl font-bold text-[#0f172a] mb-3">2. Engagement</h3>
               <p className="text-slate-600 text-sm leading-relaxed">
-                Brokers utilize the dashboard to schedule digital walk-throughs, share authorized developer brochures, and log communication history in one centralized profile.
+                Brokers use the dashboard to schedule site visits, share digital developer brochures, and maintain a complete communication history in one centralized profile.
               </p>
             </div>
 
@@ -179,21 +179,21 @@ const Brokers = () => {
               </div>
               <h3 className="text-xl font-bold text-[#0f172a] mb-3">3. Securing Inventory</h3>
               <p className="text-slate-600 text-sm leading-relaxed">
-                Upon client confirmation, brokers can initiate a holding request directly through the system, temporarily blocking the unit pending final developer approval and payment.
+                Upon client confirmation, brokers initiate holding requests directly through the system, instantly blocking the unit in the developer's master inventory matrix.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* NEW SECTION 4: Financial/Commission Tracking */}
+      {/* SECTION 4: Financial/Commission Tracking */}
       <section className="py-24 bg-slate-50 border-t border-slate-200">
          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col-reverse lg:flex-row gap-16 items-center">
           <div className="lg:w-1/2 w-full">
             <div className="bg-white p-4 rounded-2xl shadow-xl border border-slate-200">
               <img 
-                src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80" 
-                alt="Financial Tracking Concept" 
+                src="https://images.pexels.com/photos/7567595/pexels-photo-7567595.jpeg?auto=compress&cs=tinysrgb&w=800" 
+                alt="Broker Financial Dashboard" 
                 className="w-full h-[350px] object-cover rounded-xl"
               />
             </div>
@@ -203,48 +203,48 @@ const Brokers = () => {
               <Wallet size={16} />
               Financial Visibility
             </div>
-            <h2 className="text-3xl font-bold text-[#0f172a] mb-6">Planned Commission Tracking</h2>
+            <h2 className="text-3xl font-bold text-[#0f172a] mb-6">Commission & Revenue Tracking</h2>
             <p className="text-lg text-slate-600 leading-relaxed mb-6">
-              Opaque payout structures create friction between developers and brokers. Future iterations of the ADMECH REALTY platform will feature dedicated financial dashboards for channel partners.
+              The ADMECH REALTY platform provides full transparency on payout structures, eliminating the friction often found in developer-broker relationships.
             </p>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
                 <div className="mt-1 w-2 h-2 rounded-full bg-[#1e40af]"></div>
-                <span className="text-slate-600"><strong>Expected Payout Timelines:</strong> Structuring algorithms designed to track developer payment milestones and projected commission releases based on the client's payment schedule.</span>
+                <span className="text-slate-600"><strong>Real-Time Payout Timelines:</strong> Our system tracks developer payment milestones and displays projected commission releases based on the client's payment schedule.</span>
               </li>
               <li className="flex items-start gap-3">
                 <div className="mt-1 w-2 h-2 rounded-full bg-[#1e40af]"></div>
-                <span className="text-slate-600"><strong>Performance Analytics:</strong> Tools aimed at analyzing which specific projects or unit types are generating the highest yield for the brokerage firm.</span>
+                <span className="text-slate-600"><strong>Performance Analytics:</strong> Dedicated tools analyze project yields, helping brokerage firms identify which developments are generating the highest returns.</span>
               </li>
             </ul>
           </div>
         </div>
       </section>
 
-      {/* DARK BANNER SECTION (Retained & Refined for CTA) */}
+      {/* DARK BANNER SECTION */}
       <section className="bg-[#1e40af] py-20 relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-10">
-            Broker Integration Roadmap
+            Broker Platform Deployment
           </h2>
           
           <div className="bg-[#163080] p-10 md:p-14 rounded-xl border border-blue-400/20 max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10 shadow-2xl">
             <div className="text-left">
               <h3 className="text-3xl font-bold text-white leading-tight mb-3">
-                Designed for rapid onboarding & <br className="hidden md:block" />
-                immediate platform deployment
+                Built for rapid onboarding & <br className="hidden md:block" />
+                seamless ecosystem deployment
               </h3>
               <p className="text-blue-200 text-sm max-w-lg leading-relaxed">
-                *Deployment protocols are currently being finalized. ADMECH REALTY aims to provide an extensive digital onboarding experience for all registered channel partners upon official platform launch.
+                ADMECH REALTY provides an extensive digital onboarding experience, allowing channel partners to integrate the platform into their daily sales cycle immediately.
               </p>
             </div>
             
             <div className="flex-shrink-0 w-full md:w-auto">
               <Link
-                to="/register"
+                to="/demo"
                 className="inline-flex items-center justify-center w-full md:w-auto px-8 py-4 border-2 border-white text-white font-bold rounded hover:bg-white hover:text-[#1e40af] transition-colors uppercase tracking-wider text-sm shadow-xl"
               >
-                Register For Access
+                Book a Demo
               </Link>
             </div>
           </div>

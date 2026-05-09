@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Building2, Mail, MapPin, Globe, ArrowRight } from 'lucide-react';
+import { Mail, MapPin, ArrowRight } from 'lucide-react';
 import logo from "../assets/logo.png"
 
 const Footer = () => {
@@ -12,19 +12,19 @@ const Footer = () => {
           {/* Brand & Identity Section */}
           <div className="lg:col-span-5">
             <Link to="/" className="flex items-center gap-1 group mb-6 inline-flex">
-              <img src={logo} className='h-11' alt="" />
+              <img src={logo} className='h-11' alt="Admech Realty Logo" />
               <span className="font-bold text-xl tracking-tight text-white">
                 ADMECH<span className="text-blue-400"> REALTY</span>
               </span>
             </Link>
             <p className="text-slate-400 text-sm leading-relaxed max-w-sm mb-6">
-              Engineering a centralized platform to connect developers and brokers through data-driven workflows and intelligent architecture.
+              Operates a centralized platform connecting property developers and brokers through automated workflows and secure, data-driven architecture.
             </p>
             <Link 
-              to="/register" 
+              to="/demo" 
               className="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 hover:text-white transition-colors"
             >
-              Register Early Interest <ArrowRight size={16} />
+              Schedule a Platform Demo <ArrowRight size={16} />
             </Link>
           </div>
 
@@ -33,8 +33,8 @@ const Footer = () => {
             <h4 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Platform</h4>
             <ul className="space-y-4">
               {[
-                { name: 'About Us', path: '/company' }, 
-                { name: 'Architecture', path: '/architecture' },
+                { name: 'Company', path: '/company' }, 
+                { name: 'Platform', path: '/platform' }, // Changed from Architecture
                 { name: 'Developers', path: '/developers' },
                 { name: 'Brokers', path: '/brokers' },
                 { name: 'Solutions', path: '/solutions' },
@@ -68,24 +68,11 @@ const Footer = () => {
               
               <div className="flex items-center gap-3 mt-4">
                 <Mail size={18} className="text-blue-500 shrink-0" />
-                <a 
-                  href="mailto:contact@admechrealtech.in" 
+                <div 
                   className="text-slate-400 hover:text-blue-400 transition-colors"
                 >
                   contact@admechrealtech.in
-                </a>
-              </div>
-
-              <div className="flex items-center gap-3">
-                <Globe size={18} className="text-blue-500 shrink-0" />
-                <a 
-                  href="https://admechrealtech.in" 
-                  target="_blank" 
-                  rel="noreferrer"
-                  className="text-slate-400 hover:text-blue-400 transition-colors"
-                >
-                  admechrealtech.in
-                </a>
+                </div>
               </div>
             </div>
           </div>
@@ -93,24 +80,14 @@ const Footer = () => {
         </div>
       </div>
 
-      {/* Bottom Legal Bar - Strictly adhering to guidelines */}
+      {/* Bottom Legal Bar */}
       <div className="border-t border-slate-800 bg-[#0a0f1c]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
             <p>
               &copy; {new Date().getFullYear()} ADMECH REALTY PRIVATE LIMITED. All rights reserved.
             </p>
-            <div className="flex items-center gap-6">
-              <span className="hidden md:inline">Domain: admechrealtech.in</span>
-              
-              {/* This is the single combined legal page required by guidelines */}
-              <Link 
-                to="/legal" 
-                className="uppercase text-slate-400 hover:text-blue-400 transition-colors font-medium"
-              >
-                Official Policies
-              </Link>
-            </div>
+            
           </div>
         </div>
       </div>
